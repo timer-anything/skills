@@ -1,0 +1,24 @@
+{
+  "name": "timer-anything",
+  "owner": {
+    "name": "Timer Anything",
+    "url": "https://timeranything.com"
+  },
+  "metadata": {
+    "description": "Skills for the Timer Anything app."
+  },
+  "plugins": [
+    {
+      "name": "timer-anything",
+      "description": "Turns a plain description of any timed routine into a Timer Anything timer, checks it, and returns a link that opens it in the app.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "homepage": "https://timeranything.com/skill",
+      "skills": [
+        "./skills/timer-anything"
+      ]
+    }
+  ]
+}
