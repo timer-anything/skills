@@ -11,7 +11,7 @@
     {
       "name": "timer-anything",
       "description": "Turns a plain description of any timed routine into a Timer Anything timer, checks it, and returns a link that opens it in the app.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": "./",
       "strict": false,
       "license": "MIT",
